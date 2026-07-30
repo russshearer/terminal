@@ -44,7 +44,7 @@
           "template": " {{ if .WSL }}WSL {{ end }}{{ .Icon }} ",
           "powerline_symbol": "\ue0b0",
           "options": {
-            "windows": "\uf871",
+            "windows": "\ue70f",
             "fedoralinux": "\uf30a"
           }
         },
