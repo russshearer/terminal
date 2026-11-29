@@ -31,7 +31,7 @@
           "style": "powerline",
           "foreground": "#d2ff5e",
           "background": "#0087D8",
-          "template": " {{ if .SSHSession }}\ud83d\udce1 {{ end }}{{ .UserName }}@{{ .HostName }}",
+          "template": "{{ if .SSHSession }}\ud83d\udce1 {{ end }}{{ .UserName }}@{{ .HostName }}",
           "powerline_symbol": "\ue0b0",
           "options": {
             "display_host": true,
